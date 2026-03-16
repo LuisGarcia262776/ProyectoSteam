@@ -1,0 +1,4 @@
+com\mycompany\steampersistencia\IVideojuegosDAO.class
+com\mycompany\steampersistencia\ManejadorConexiones.class
+com\mycompany\steampersistencia\VideojuegosDAO.class
+com\mycompany\steampersistencia\PersistenciaException.class
